@@ -1,0 +1,49 @@
+{
+  "mode": "full",
+  "config": {
+    "aval_msgs": 5000,
+    "pos_msgs": 2000,
+    "sac_msgs": 1000,
+    "ml_msgs": 10000,
+    "ml_per": 10,
+    "perm": 30,
+    "boot": 300,
+    "dist_n": 50000,
+    "nist_seqs": 100,
+    "tp_reps": 5,
+    "tp_sizes": [
+      64,
+      1024,
+      65536,
+      1048576
+    ],
+    "xgb_bits": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120
+    ]
+  },
+  "seed": 20261209,
+  "rounds": 12,
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 9, GenuineIntel",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.10.0",
+  "xgboost": "3.4.1",
+  "date": "2026-12-12 01:32:17"
+}

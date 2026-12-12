@@ -1,0 +1,14 @@
+Quantity,Value
+Messages,1000
+Perturbations,440000
+Mean flip probability,0.5000
+SD of matrix,0.0159
+Ideal SD (sampling),0.0158
+Entries outside 95% band (%),5.5309
+Max abs(P-0.5),0.0740
+"Expected max abs(P-0.5) (ideal, simulated)",0.0712
+Chi-square,56836.2200
+dof,56320
+p-value,0.0623
+"Avalanche stability [45%,55%] (%)",75.0018
+"Ideal stability, 128-bit (%)",74.9560

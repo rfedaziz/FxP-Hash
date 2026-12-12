@@ -1,0 +1,5 @@
+Design,Flipped bytes,Mean avalanche %,Min bits changed
+"v1 (R=8, submitted)",0-7,50.03671875,47
+"v1 (R=8, submitted)",48-54,35.353125,20
+"v2 (R=12, proposed)",0-7,49.926171875,44
+"v2 (R=12, proposed)",48-54,50.082812499999996,41

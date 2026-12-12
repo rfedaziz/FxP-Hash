@@ -1,0 +1,3 @@
+Test,Sequences,Pass rate (p >= 0.01),Uniformity p-value
+Frequency (monobit),100,1.0,0.8352317475294699
+Runs,100,1.0,0.3819345753315334

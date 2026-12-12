@@ -1,0 +1,2 @@
+Output-bit pairs,Samples,Mean abs(r),Max abs(r),Approx. expected max abs(r) (independent bits),Pairs with abs(r) > 3/sqrt(N) (%)
+8128,440000,0.0011930505897265599,0.006086533549609985,0.006638803749847698,0.2706692913385827
