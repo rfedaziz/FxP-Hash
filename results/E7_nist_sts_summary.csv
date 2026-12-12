@@ -1,0 +1,16 @@
+test,sub,minp,mink,n,stars
+Frequency,1,0.289667,100,100,0
+BlockFrequency,1,0.851383,99,100,0
+CumulativeSums,2,0.249284,100,100,0
+Runs,1,0.834308,100,100,0
+LongestRun,1,0.55442,100,100,0
+Rank,1,0.108791,98,100,0
+FFT,1,0.249284,99,100,0
+NonOverlappingTemplate,148,0.002758,97,100,0
+OverlappingTemplate,1,0.366918,99,100,0
+Universal,1,0.911413,100,100,0
+ApproximateEntropy,1,0.401199,99,100,0
+RandomExcursions,8,0.170294,60,61,0
+RandomExcursionsVariant,18,0.116519,59,61,0
+Serial,2,0.23681,100,100,0
+LinearComplexity,1,0.304126,100,100,0
